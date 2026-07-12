@@ -193,7 +193,7 @@ Bearer <JWT_TOKEN>
 
 MERN Stack Developer
 
-LinkedIn: [Mursal Ugas Ali](https://www.linkedin.com/in/mursal-ali)
+LinkedIn: [Mursal Ugas Ali](https://www.linkedin.com/in/mursal-ugas-remote)
 
 ---
 
